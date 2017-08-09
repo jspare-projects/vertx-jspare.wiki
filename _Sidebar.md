@@ -7,3 +7,4 @@
     * [[Architecture|Architecture]]
     * [[Dependency Resolutions|DependencyResolutions]]
     * [[Other References|OtherReferences]]
+    * [[Version 1 Documentation|v1Docs]]

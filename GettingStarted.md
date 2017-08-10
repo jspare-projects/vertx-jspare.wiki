@@ -2,7 +2,7 @@ _How to start doing dependency injection with Guice._
 ### Getting Started
 With dependency injection, objects accept dependencies in their constructors. To construct an object, you first build its dependencies. But to build each dependency, you need _its_ dependencies, and so on. So when you build an object, you really need to build an *object graph*. 
 
-###Dependencies###
+### Dependencies
 Follow the required dependencies for start:
 
 ```xml

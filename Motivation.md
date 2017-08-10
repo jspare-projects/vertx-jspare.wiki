@@ -19,4 +19,4 @@ You should ask yourself why to use a different framework for do this? Our answer
 
 _Try it with kotlin, you will not regret it_
 
-[[Getting started|GettingStarted]] explains how this all works.
+[[Getting Started|GettingStarted]] explains how this all works.

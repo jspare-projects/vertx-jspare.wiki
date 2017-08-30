@@ -11,15 +11,30 @@ The original jspare framework documentation are available at
 
 ## Core Features
 
-* Lightweight, Modern and Intuitive Java Container
-* We are easy to configure
-* Forget all annoying applications mapping, like the legacy of xml...
-* Dependency Injection with a simple more not simplist container!
-* Easy way to create components and resources, uncoupling your architecture
-* Qualification and a practical way to change implementation of a component
-* Simple conventions, for improve your experience
-* Easy Bootstrap for your Java applications
+* Reactive and Scallable applications
+* Develop Web applications with agility and intuitively
+* Container for components injection and inversion control
+* All Vert.x Web features
+* Work with intuitive conventions
+* Have fun!
 
 _Try it with kotlin, you will not regret it_
+
+### JSpare Vert.x
+
+Our great goal is to try to extract the best of both worlds, keep the essence and make the development productive, organized and fun. From now on we will enter this new world, come on, without prejudice, will anything be good?
+
+### Version Reference
+
+Right now, there are twoo artifacts available:
+
+* vertx-jspare
+* vertx-jspare-web
+
+| vert.x | jspare-core | vertx-jspare |
+|--------|-------------|--------------|
+| 3.4.3  | 3.0.1       | 3.0.3        |
+
+We are 100% compatible with the entire ecosystem, so do not be afraid!
 
 [[Getting Started|GettingStarted]] explains how this all works.

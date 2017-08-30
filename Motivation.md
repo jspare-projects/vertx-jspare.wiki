@@ -22,7 +22,13 @@ Hey, it's all about! both are out of box, and believe that developing must be co
 The original jspare framework documentation are available at
 [framework.jspare.org](http://framework.jspare.org). Enjoy! Jspare is fun too!
 
-## Core Features
+_Try it with kotlin, you will not regret it_
+
+### JSpare Vert.x
+
+Our great goal is to try to extract the best of both worlds, keep the essence and make the development productive, organized and fun. From now on we will enter this new world, come on, without prejudice, will anything be good?
+
+### Vert.x Jspare are:
 
 * Reactive and Scallable applications
 * Develop Web applications with agility and intuitively
@@ -30,12 +36,6 @@ The original jspare framework documentation are available at
 * All Vert.x Web features
 * Work with intuitive conventions
 * Have fun!
-
-_Try it with kotlin, you will not regret it_
-
-### JSpare Vert.x
-
-Our great goal is to try to extract the best of both worlds, keep the essence and make the development productive, organized and fun. From now on we will enter this new world, come on, without prejudice, will anything be good?
 
 ### Version Reference
 

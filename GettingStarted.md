@@ -1,15 +1,14 @@
-_How to start doing dependency injection with Guice._
+_How to start wieh Vert.x Jspare_
 ### Getting Started
-With dependency injection, objects accept dependencies in their constructors. To construct an object, you first build its dependencies. But to build each dependency, you need _its_ dependencies, and so on. So when you build an object, you really need to build an *object graph*. 
 
 ### Dependencies
 Follow the required dependencies for start:
 
 ```xml
 <parent>
-  <groupId>org.jspare</groupId>
-  <artifactId>jspare-core</artifactId>
-  <version>${jspare.version}</version>
+  <groupId>org.jspare.vertx</groupId>
+  <artifactId>vertx-jspare</artifactId>
+  <version>${vertx-jspare.version}</version>
 </parent>
 ```
 
@@ -20,7 +19,7 @@ sourceCompatibility = 1.8
 targetCompatibility = 1.8
 
 dependencies {
-    compile "org.jspare:jspare-core:${jspare.version}"
+    compile "org.jspare.org:vertx-jspare:${vertx-jspare.version}"
 }
 ```
 

@@ -39,14 +39,14 @@ Our great goal is to try to extract the best of both worlds, keep the essence an
 
 ### Version Reference
 
-Right now, there are twoo artifacts available:
+Right now, there are twoo core artifacts available:
 
 * vertx-jspare
 * vertx-jspare-web
 
 | vert.x | jspare-core | vertx-jspare |
 |--------|-------------|--------------|
-| 3.4.3  | 3.0.1       | 3.0.3        |
+| 3.4.3  | 3.0.1       | 3.1.0        |
 
 We are 100% compatible with the entire ecosystem, so do not be afraid!
 

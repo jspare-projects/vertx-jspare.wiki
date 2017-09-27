@@ -46,7 +46,7 @@ Right now, there are twoo core artifacts available:
 
 | vert.x | jspare-core | vertx-jspare |
 |--------|-------------|--------------|
-| 3.4.3  | 3.0.1       | 3.1.0        |
+| 3.4.3  | 3.0.1       | 3.1.1        |
 
 We are 100% compatible with the entire ecosystem, so do not be afraid!
 

@@ -30,6 +30,6 @@ class Foo {
 
 ```
 
-Another interesting feature it is a hability to register some interface in container and retrieve your instance after this. Any service interface can be registered and injected. See [Modules page](./Modules) to see like do this.
+Another interesting feature it is a hability to register some interface in container and retrieve your instance after this. Any service interface can be registered and injected. See [Modules page](./Vert.x-Jspare-Core---Modules) to see like do this.
 
 **NOTE**:: JSR-330 places additional constraints on injection points. Fields must be non-final. Optional injection is not supported. Methods must be non-abstract and not have type parameters of their own. Additionally, method overriding differs in a key way: If a class being injected overrides a method where the superclass' method was annotated with `javax.inject.Inject`, but the subclass method is not annotated, then the method will not be injected.

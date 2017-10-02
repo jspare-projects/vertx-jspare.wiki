@@ -22,6 +22,5 @@
   * Contribute
     * [[Examples|Examples]]
     * [[Issues and Bugs|IssuesBugs]]
-    * [[Changelog]]
     * [[Other References|OtherReferences]]
     * [[v1 Documentation|v1Docs]]

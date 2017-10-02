@@ -12,7 +12,7 @@
     * [[Launcher|Vert.x Jspare Core - Launcher]]
   * Vert.x Jspare Web
     * [[Overview|Vert.x Jspare Web- Overview]]
-    * [[HttpServer Builder|Vert.x Jspare Web - Fluent Builders]]
+    * [[Fluent Builders|Vert.x Jspare Web - Fluent Builders]]
     * [[Annotated Route Mapping|Vert.x Jspare Web - Annotated Route Mapping]]
     * [[Extension|Vert.x Jspare Web - Extension]]
   * Vert.x Jspare Unit

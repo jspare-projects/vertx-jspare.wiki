@@ -10,7 +10,7 @@ Follow the required dependencies for start with vertx-jspare
 <dependency>
   <groupId>org.jspare.vertx</groupId>
   <artifactId>vertx-jspare-web</artifactId>
-  <version>1.0.0</version>
+  <version>${vertxJspare.version}</version>
 </dependency>
 ```
 
@@ -18,7 +18,7 @@ Follow the required dependencies for start with vertx-jspare
 
 ```groovy
 dependencies {
-    compile "org.jspare.vertx:vertx-jspare-web:1.0.0"
+    compile "org.jspare.vertx:vertx-jspare-web:$vertxJspare"
 }
 ```
 

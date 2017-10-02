@@ -46,7 +46,7 @@ public class LoginController {
 
 But if our interface not define your implementation, we can use the modules to this:
 
-```
+
 The `SignInServiceImpl` will be used when the container invoke `SignInService` interface.
 
 ```java

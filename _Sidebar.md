@@ -19,6 +19,12 @@
   * Vert.x Jspare Unit
     * [[Overview|Vert.x Jspare Unit - Overview]]
     * [[API Usage|Vert.x Jspare Unit - API Usage]]
+  * Release Notes & Breaking Changes
+    * [[3.2.0 Release Notes & Breaking Changes|3.2.0 Release Notes & Breaking Changes]]
+    * [[3.1.0 Release Notes & Breaking Changes|3.1.0 Release Notes & Breaking Changes]]
+    * [[3.0.0 Release Notes & Breaking Changes|3.0.0 Release Notes & Breaking Changes]]
+    * [[2.X.X Release Notes & Breaking Changes|2.X.X Release Notes & Breaking Changes]]
+    * [[1.X.X Release Notes & Breaking Changes|1.X.X Release Notes & Breaking Changes]]
   * Contribute
     * [[Examples|Examples]]
     * [[Issues and Bugs|IssuesBugs]]
